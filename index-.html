@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Happy Birthday Shezza ❤️</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#120014,#ff69b4);color:#fff;display:flex;align-items:center;justify-content:center;height:100vh;text-align:center}
+.card{background:rgba(255,255,255,.12);padding:30px;border-radius:20px;max-width:420px}
+input,button{padding:12px;border-radius:25px;border:none;margin-top:12px}
+button{background:#ffd54f;cursor:pointer}
+#story{display:none}
+</style>
+</head>
+<body>
+<div class="card" id="home">
+<h1>🎂 Happy Birthday Shezza ❤️</h1>
+<p>Wear your earphones 🎧</p>
+<input id="pw" placeholder="Password">
+<br><button onclick="go()">Enter</button>
+</div>
+<div class="card" id="story">
+<h1>✨ Surprise! ✨</h1>
+<p>Happy Birthday! Wishing you happiness, health and beautiful memories forever. ❤️</p>
+</div>
+<script>
+function go(){
+ if(document.getElementById('pw').value==='10082010'){
+   home.style.display='none';
+   story.style.display='block';
+ }else alert('Wrong password');
+}
+</script>
+</body>
+</html>
